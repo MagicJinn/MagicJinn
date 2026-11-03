@@ -140,7 +140,7 @@ Beacon Aura improves beacons by allowing you to *soak* in the beacon's effects w
 
 Better Pet Teleporting is a Minecraft mod that vastly improves pet teleportation logic so you don't lose them. It supports all pets across all dimensions, ensuring your pets can always find you, even in unloaded chunks or when crossing dimensions. It has automatic support for mods (as long as they inherit the `EntityTameable` class) and randomized teleportation to prevent entity cramming. Feature-complete.
 
-**Language: Java**
+**Language: Java**<br>
 **Technologies: Minecraft Modding, Forge**<br>
 [**Modrinth**](https://modrinth.com/mod/better-pet-teleporting), [**Curseforge**](https://www.curseforge.com/minecraft/mc-mods/better-pet-teleporting)
 
@@ -157,9 +157,9 @@ Better Pet Teleporting is a Minecraft mod that vastly improves pet teleportation
 
 Silly indie platformer made in 3 days for **SpeedJam #4** with a team of 4. I did **development** together with AhaUser1, implementing gameplay, controls and levels. You play as a gremlin-like demon in a collapsing simulation where bits are overflowing; the goal is to escape and fix it. Art by Dr. Duskbunny, music/sfx by Aenjo.
 
-**Language: GDScript (Godot)**
-**Role: Developer (gameplay, systems)**
-**Technologies: Godot**
+**Language: GDScript (Godot)**<br>
+**Role: Developer (gameplay, systems)**<br>
+**Technologies: Godot**<br>
 [**Itch.io**](https://magicjinn.itch.io/no-verflow)
 
 ## As Per My Last Card
@@ -168,9 +168,9 @@ Silly indie platformer made in 3 days for **SpeedJam #4** with a team of 4. I di
 
 Card game about corporate warfare. Small startup vs. massive corporation. Made for the **1 bit game jam** (theme: Capitalism). I did **development** with AhaUser1 (who also did the artwork). The corporation plays a card each turn, you try to survive as long as possible. Music by DELLTAmusic.
 
-**Language: C# (Unity)**
-**Role: Developer (gameplay, UI, logic)**
-**Technologies: Unity**
+**Language: C# (Unity)**<br>
+**Role: Developer (gameplay, UI, logic)**<br>
+**Technologies: Unity**<br>
 [**Itch.io**](https://ahawarrior1.itch.io/as-per-my-last-card)
 
 ## Minor Projects
