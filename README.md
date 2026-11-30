@@ -98,7 +98,7 @@ Beyond new features, Quantum Things addresses numerous critical bugs and perform
 
 The Block Keeps Ticking is a complete rewrite of Alive World (which is a fork of Presence Not Required) that allows blocks and entities to continue progressing in unloaded chunks, so your farms, furnaces, and passive mobs keep growing and working even when you're far away. The mod supports block entities (furnaces, campfires, brewing stands), crops and stems, nether wart, cocoa beans, tree saplings, leaves, farmland, growing plants (kelp, bamboo, sugar cane, cactus), budding amethyst, cauldrons, dried ghast and sniffer eggs and more. Features include time modes (world time or real time progression), lazy tax settings to slow down simulation, and per-object configuration to enable or disable simulation for specific blocks and entities individually. The mod is completely serverside, so vanilla clients can still play while the mod is installed. Other mods can register custom ticking objects via the API.
 
-The mod ships for both Fabric and NeoForge, and recent updates added a `/tbkt` command to simulate blocks or whole chunks on demand. A deterministic in-game self-test suite drives the supported blocks through `/tbkt simulate`, and CI runs it on both loaders to catch regressions.
+The mod ships for both Fabric and NeoForge, and 1.3 added a `/tbkt` command to simulate blocks or whole chunks on demand. A deterministic in-game self-test suite drives the supported blocks through `/tbkt simulate`, and CI runs it on both loaders to catch regressions.
 
 **Language: Java**<br>
 **Technologies: Minecraft Modding, Fabric, NeoForge**<br>
