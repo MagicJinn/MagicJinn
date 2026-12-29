@@ -188,7 +188,7 @@ Card game about corporate warfare. Small startup vs. massive corporation. Made f
 - **Twitch**: [MagicJinn](https://twitch.tv/magicjinn)
 - **Twitter**: [@MagicJinn__](https://x.com/MagicJinn__)
 - **LinkedIn**: [Marijn Bogerd](https://www.linkedin.com/in/marijn-bogerd-93bb0a2a4/)
-- **Instagram**: [manderinjo](https://instagram.com/manderinjo/)
+- **Instagram**: [magicjinn](https://instagram.com/magicjinn/)
 - **Discord**: [MagicJinn's Realm](https://discord.gg/bQvtauxXWp)
 - **Nexusmods**: [MagicJinn](https://nexusmods.com/users/88893538)
 - **Modrinth**: [MagicJinn](https://modrinth.com/user/MagicJinn)
